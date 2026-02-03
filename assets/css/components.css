@@ -1,0 +1,66 @@
+button,
+.btn-primary {
+  background: var(--color-accent);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-weight: 500;
+}
+
+button:hover,
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+form {
+  background: var(--color-surface);
+  padding: var(--space-lg);  
+  box-shadow: var(--shadow-soft);
+}
+
+fieldset {
+  border: none;
+  margin-bottom: var(--space-md);
+}
+
+label {
+  display: block;
+  margin-top: var(--space-sm);
+  font-weight: 500;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid #ddd;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+#form-message {
+  margin-top: var(--space-md);
+  font-weight: 500;
+}
+@media (max-width: 600px) {
+  form {
+    padding: var(--space-md);
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .form-actions button {
+    width: 100%;
+  }
+}

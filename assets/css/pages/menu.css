@@ -1,0 +1,25 @@
+#menu-container
+{
+ text-align: center;
+}
+h2
+{
+ color: rgb(143, 143, 143);
+}
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-md);
+}
+section + section {
+  margin-top: var(--space-lg);
+}
+.dish-card {
+  background: rgba(255, 255, 255, 0.2);  
+  padding: var(--space-md);  
+  box-shadow: var(--shadow-soft);
+}
+
+.dish-card span {
+  color: var(--color-muted);
+}

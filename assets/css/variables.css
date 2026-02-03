@@ -1,0 +1,26 @@
+:root {
+  /* Couleurs */
+  --color-bg: #fafafa;
+  --color-surface: #ffffff;
+  --color-primary: #1f2933;      /* gris très foncé */
+  --color-accent: #c99e56;       /* doré/brun chic */
+  --color-muted: #6b7280;
+  --color-success: #15803d;
+  --color-error: #b91c1c;
+
+  /* Typo */
+  --font-base: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Espaces */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+
+  /* Rayons */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+
+  /* Ombre */
+  --shadow-soft: 0 8px 20px rgba(0,0,0,0.06);
+}

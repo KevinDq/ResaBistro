@@ -1,0 +1,30 @@
+.contact-info ul {
+  margin-top: var(--space-sm);
+}
+
+.contact-info li {
+  margin-bottom: 0.5rem;
+}
+
+.contact-form {
+  margin-top: var(--space-lg);
+}
+
+textarea {
+  resize: vertical;
+}
+
+.form-hint {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  margin-top: var(--space-sm);
+}
+#contact-message
+{
+    width: 100%;
+}
+#message-submit
+{
+    display: block;
+    margin-top: 15px;
+}
